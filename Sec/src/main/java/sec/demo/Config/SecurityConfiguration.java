@@ -13,11 +13,12 @@ public class SecurityConfiguration {
     @Bean
     SecurityFilterChain securityFilterChain(HttpSecurity http) {
 
-        http.csrf(csrf -> csrf.disable())
-                .authorizeHttpRequests(authz -> authz
-                        .requestMatchers("/public/data").permitAll()
-                        .anyRequest().authenticated())
-                .formLogin(lg -> {});
+        http
+            .csrf(csrf -> csrf.disable())
+            .authorizeHttpRequests(authz -> authz
+                .requestMatchers("/public/data").permitAll()
+                .anyRequest().authenticated());
+                // .formLogin(lg -> {});
 
         return http.build();
     }
