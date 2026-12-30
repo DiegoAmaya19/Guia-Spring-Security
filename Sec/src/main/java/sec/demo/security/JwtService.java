@@ -12,7 +12,7 @@ import io.jsonwebtoken.security.Keys;
 
 @Service
 public class JwtService {
-    
+
     private final SecretKey key;
 
     private final long expiration;
@@ -22,9 +22,8 @@ public class JwtService {
         this.expiration = expiration;
     }
 
-
     // Generar el Token
-    public String generateToken(String username){
+    public String generateToken(String username) {
 
         Date now = new Date();
 
@@ -38,8 +37,8 @@ public class JwtService {
     }
 
     // Extraer el username del token
-    public String extractUserName(String token){
-        
+    public String extractUserName(String token) {
+
         return Jwts.parser()
                 .verifyWith(key)
                 .build()

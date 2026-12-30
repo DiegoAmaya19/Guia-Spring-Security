@@ -1,2 +1,23 @@
 ###
 GET http://localhost:8080/public/hola
+
+###
+POST http://localhost:8080/api/user/create
+Content-Type: application/json
+
+{
+    "nombre": "Maria Lopez",
+    "userName": "mlopez",
+    "password": "lllopp2026."
+}
+
+###
+PUT http://localhost:8080/api/user/update/id/2
+Content-Type: application/json
+
+{
+    "nombre": "Maria Lopez",
+    "userName": "mlopez",
+    "password": "lllopp2026.",
+    "role": "STANDARD"
+}

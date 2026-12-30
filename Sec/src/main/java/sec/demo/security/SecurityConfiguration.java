@@ -29,6 +29,7 @@ public class SecurityConfiguration {
                         auth -> auth
                                 .requestMatchers("/public/data").permitAll()
                                 .requestMatchers("/public/hola").permitAll()
+                                .requestMatchers("/api/user/**").permitAll()
                                 .anyRequest().authenticated())
                 .addFilterBefore(filter, UsernamePasswordAuthenticationFilter.class);
         // .formLogin(lg -> {});

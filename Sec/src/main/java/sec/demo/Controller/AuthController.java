@@ -13,10 +13,10 @@ import sec.demo.Model.Entity.LoginRequest;
 @RequestMapping("/auth")
 public class AuthController {
     
-    @PostMapping("/logon")
+    @PostMapping("/login")
     public Map<String, String> login(@RequestBody LoginRequest loginRequest){
 
-        return null;
+        return Map.of("","");
 
     }
 
