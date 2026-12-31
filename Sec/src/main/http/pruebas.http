@@ -1,5 +1,6 @@
 ###
 GET http://localhost:8080/public/hola
+Authorization: Basic dXNlcnAxOnBhc3N3b3JkMTIz
 
 ###
 POST http://localhost:8080/api/user/create

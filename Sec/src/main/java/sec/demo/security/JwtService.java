@@ -28,6 +28,7 @@ public class JwtService {
         Date now = new Date();
 
         return Jwts.builder()
+                .claim(username, now)
                 .subject(username)
                 .issuedAt(now)
                 .expiration(new Date(now.getTime() + expiration))
